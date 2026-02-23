@@ -1,0 +1,26 @@
+{
+  "development": {
+    "username": "postgres",
+    "password": "Postgres@123",
+    "database": "ecommerce",
+    "host": "localhost",
+    "dialect": "postgres",
+    "port": 5432
+  },
+  "test": {
+    "username": "postgres",
+    "password": "Postgres@123",
+    "database": "ecommerce_test",
+    "host": "localhost",
+    "dialect": "postgres",
+    "port": 5432
+  },
+  "production": {
+    "username": "postgres",
+    "password": "Postgres@123",
+    "database": "ecommerce_prod",
+    "host": "localhost",
+    "dialect": "postgres",
+    "port": 5432
+  }
+}
